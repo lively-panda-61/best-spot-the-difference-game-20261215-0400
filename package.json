@@ -1,0 +1,1 @@
+{"description":"Twin Lanterns — a spot-the-difference game of four hand-drawn night scenes.","license":"MIT","name":"twin-lanterns-spot-the-difference","private":true,"scripts":{"build":"node main.ts","test":"node --test tests/*.test.mjs"},"type":"module","version":"1.0.0"}

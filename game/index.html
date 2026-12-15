@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-lantern" aria-hidden="true"></span>
+      <div>
+        <h1>Twin Lanterns</h1>
+        <p id="tagline">Spot the difference &middot; four night scenes</p>
+      </div>
+    </div>
+    <nav id="scene-tabs" aria-label="Choose a scene"></nav>
+    <div id="hud">
+      <div class="hud-box" id="counter-box">
+        <span class="hud-label">Differences left</span>
+        <span id="counter">7</span>
+        <span id="pips" aria-hidden="true"></span>
+      </div>
+      <div class="hud-box" id="timer-box">
+        <span class="hud-label">Time</span>
+        <span id="clock">3:00</span>
+        <span id="timer-track"><span id="timer-fill"></span></span>
+      </div>
+      <div class="hud-box">
+        <span class="hud-label">Score</span>
+        <span id="score">0</span>
+        <span id="streak"></span>
+      </div>
+    </div>
+  </header>
+
+  <section id="board-wrap">
+    <canvas id="board" width="1240" height="512" aria-label="Two near-identical pictures side by side. Click a difference on either picture."></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-stars" aria-hidden="true"></p>
+        <p id="overlay-body"></p>
+        <ul id="overlay-list"></ul>
+        <div id="overlay-actions">
+          <button id="overlay-primary" type="button"></button>
+          <button id="overlay-secondary" type="button"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="controls">
+    <p id="scene-name"></p>
+    <p id="message" role="status"></p>
+    <div id="buttons">
+      <button id="hint-btn" type="button">Hint <span id="hint-count">(3)</span> <kbd>H</kbd></button>
+      <button id="pause-btn" type="button">Pause <kbd>P</kbd></button>
+      <button id="restart-btn" type="button">Restart <kbd>R</kbd></button>
+      <button id="mute-btn" type="button">Sound on <kbd>M</kbd></button>
+    </div>
+    <p id="keys">Click either picture &middot; arrows + <kbd>Enter</kbd> aim by keyboard &middot; a miss costs 5s</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
